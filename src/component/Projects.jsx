@@ -10,9 +10,11 @@ import Reveal from "./Reveal";
 
 const projectList = [
   {
-    title: "JARVIS RCSA",
-    description:
-      "An enterprise-grade Risk & Control Self-Assessment (RCSA) platform for financial institutions. Worked with a team to build AI-powered document analysis and automated, audit-ready compliance reports using the Claude API.",
+    title: "Enterprise Project Management & AI Operations Platform",
+
+description:
+"Designed and built an enterprise-grade platform featuring a complete project management system, AI-powered document intelligence, contract clause extraction, automated data analysis pipelines, workflow automation, compliance reporting, and interactive dashboard analytics. The platform combines multiple enterprise systems into a single end-to-end solution for complex business workflows.",
+
     technologies: ["React", "TypeScript", "Node.js", "PostgreSQL", "Claude AI"],
     // 👉 Apni screenshot ko src/assets/jarvis.png ke naam se save karo
     image: jarvis,
