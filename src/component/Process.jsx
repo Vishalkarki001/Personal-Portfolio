@@ -41,7 +41,7 @@ export default function Process() {
               return (
                 <Item as="li" key={step.title} className="relative md:grid md:grid-cols-2 md:gap-12 items-center">
                   {/* node */}
-                  <span className="absolute left-5 md:left-1/2 -translate-x-1/2 top-6 md:top-1/2 md:-translate-y-1/2 grid place-items-center w-10 h-10 rounded-full bg-white dark:bg-black border-2 border-orange-500 text-orange-500 z-10">
+                  <span className="absolute left-5 md:left-1/2 -translate-x-1/2 top-6 md:top-1/2 md:-translate-y-1/2 grid place-items-center w-10 h-10 rounded-full bg-white dark:bg-[#0b0b0d] border-2 border-orange-500 text-orange-500 z-10">
                     <Icon />
                   </span>
                   <div className={`ml-14 md:ml-0 ${left ? "md:pr-6 md:text-right" : "md:col-start-2 md:pl-6"}`}>

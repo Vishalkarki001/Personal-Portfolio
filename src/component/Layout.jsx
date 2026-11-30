@@ -14,7 +14,7 @@ import { absoluteUrl } from "../data/site";
 
 function Layout() {
   return (
-    <div className="min-h-screen bg-white dark:bg-black text-slate-900 dark:text-white selection:bg-orange-500/30">
+    <div className="min-h-screen bg-white dark:bg-transparent text-slate-900 dark:text-white selection:bg-orange-500/30">
       <Seo title={HOME_META.title} description={HOME_META.description} canonical={absoluteUrl("/")} />
       <Header />
       <main>

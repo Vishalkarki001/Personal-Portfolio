@@ -3,7 +3,7 @@ import { FadeUp, Stagger, Item, Tilt, m, Parallax } from "./motion";
 import ProjectCard from "./ProjectCard";
 import { projects } from "../data/projects";
 
-const FEATURED_COUNT = 2;
+const FEATURED_COUNT = 3;
 
 function FeaturedProject({ project, flip = false }) {
   return (

@@ -1,5 +1,6 @@
 import repup from "../assets/repup.jpg";
 import jarvis from "../assets/jarvis.jpg";
+import gitascroll from "../assets/gitascroll.jpg";
 import agrogrow from "../assets/agrow.jpg";
 import agrogreenvibe from "../assets/agrovibe.jpg";
 import books from "../assets/books.jpg";
@@ -46,6 +47,24 @@ export const projects = [
     image: jarvis,
     link: "https://github.com/thestemmlergroup/jarvis_rcsa",
     live: "https://jarvis-rcsa.up.railway.app",
+    featured: true,
+  },
+  {
+    slug: "gita-scroll",
+    title: "Gita Scroll — Bhagavad Gita, Read Like Reels",
+    tagline: "Bilingual spiritual app with AI guidance and 1,400+ SEO pages",
+    description:
+      "A full-stack web app that makes the Bhagavad Gita easy to read daily: all 18 chapters and 701 shloks in a full-screen reel feed, each with a simple meaning and a lesson for today. Switch the whole app between English and Hindi, pick shloks by mood (stress, anger, fear, focus and more), ask questions to \"Ask the Gita\" powered by Claude, listen to verses, keep a daily streak and share 1080×1920 story cards to WhatsApp. A public, search-indexed Gita library of 1,462 pages (chapters, verses, topics) drives organic traffic, while the member app syncs progress across devices.",
+    highlights: [
+      "Reel-style feed for 701 shloks with English and Hindi meanings and lessons",
+      "\"Ask the Gita\" AI assistant with saved conversations and safety guardrails",
+      "1,462 statically generated SEO pages with sitemap, structured data and llms.txt",
+      "Supabase auth (email + Google), Row Level Security, admin panel, installable PWA",
+    ],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind v4", "shadcn/ui", "Supabase", "PostgreSQL", "Claude API", "PWA"],
+    image: gitascroll,
+    link: "https://github.com/Vishalkarki001/gita-scroll",
+    live: "https://gitascroll.vercel.app",
     featured: true,
   },
   {

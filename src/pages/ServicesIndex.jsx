@@ -17,7 +17,7 @@ export const SERVICES_INDEX_META = {
 
 export default function ServicesIndex() {
   return (
-    <div className="min-h-screen bg-white dark:bg-black text-slate-900 dark:text-white selection:bg-orange-500/30">
+    <div className="min-h-screen bg-white dark:bg-transparent text-slate-900 dark:text-white selection:bg-orange-500/30">
       <Seo title={SERVICES_INDEX_META.title} description={SERVICES_INDEX_META.description} canonical={absoluteUrl("/services")} />
       <Header />
       <main>

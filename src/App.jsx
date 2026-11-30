@@ -65,6 +65,10 @@ function App() {
   return (
     <MotionProvider>
       <ScrollManager />
+      <div className="starfield" aria-hidden="true">
+        <div className="star-layer l1" />
+        <div className="star-layer l2" />
+      </div>
       <ScrollProgress />
       <AnimatedRoutes />
       <Toaster position="bottom-right" toastOptions={{ style: { borderRadius: "12px", fontWeight: 500 } }} />

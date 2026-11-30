@@ -106,7 +106,7 @@ export default function Contact() {
                 <m.div
                   initial={{ opacity: 0, scale: 0.96 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  className="absolute inset-0 z-10 grid place-items-center bg-white/95 dark:bg-black/90 text-center p-8"
+                  className="absolute inset-0 z-10 grid place-items-center bg-white/95 dark:bg-[#050507]/90 text-center p-8"
                 >
                   <div>
                     <m.div initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.1 }} className="mx-auto grid place-items-center w-16 h-16 rounded-full bg-green-500/10 text-green-500 text-3xl">

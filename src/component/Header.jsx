@@ -108,7 +108,7 @@ function Header() {
       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       className={`fixed top-0 left-0 w-full z-50 transition-colors duration-300 ${
         scrolled
-          ? "bg-white/80 dark:bg-black/70 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 shadow-sm"
+          ? "bg-white/80 dark:bg-[#050507]/70 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 shadow-sm"
           : "bg-transparent border-b border-transparent"
       }`}
     >
@@ -147,7 +147,7 @@ function Header() {
       </nav>
 
       <div
-        className={`md:hidden overflow-hidden transition-[max-height,opacity] duration-300 bg-white/95 dark:bg-black/95 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 ${
+        className={`md:hidden overflow-hidden transition-[max-height,opacity] duration-300 bg-white/95 dark:bg-[#050507]/95 backdrop-blur-xl border-b border-slate-200 dark:border-white/10 ${
           open ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
         }`}
       >

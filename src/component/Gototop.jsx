@@ -28,7 +28,7 @@ function Gototop() {
       aria-label="Back to top"
       whileHover={{ scale: 1.08 }}
       whileTap={{ scale: 0.94 }}
-      className={`fixed bottom-6 right-6 z-50 grid place-items-center w-12 h-12 rounded-full bg-white dark:bg-black text-orange-500 border border-slate-200 dark:border-white/10 shadow-lg transition-all duration-300 ${
+      className={`fixed bottom-6 right-6 z-50 grid place-items-center w-12 h-12 rounded-full bg-white dark:bg-[#0b0b0d] text-orange-500 border border-slate-200 dark:border-white/10 shadow-lg transition-all duration-300 ${
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
       }`}
     >

@@ -84,7 +84,7 @@ export const services = [
     ],
     deliverables: ["Next.js project with App Router and TypeScript", "SEO metadata, sitemap and robots configuration", "Lighthouse report before hand-over", "Vercel deployment with preview environments", "Documentation for content editors"],
     stack: ["Next.js", "React Server Components", "TypeScript", "Tailwind CSS", "Supabase", "Prisma", "Vercel"],
-    projects: ["repup", "jarvis"],
+    projects: ["gita-scroll", "repup", "jarvis"],
     timeline: "2–6 weeks depending on pages and features",
     faqs: [
       { q: "App Router or Pages Router?", a: "App Router for all new projects. I can also maintain or migrate Pages Router codebases." },
@@ -125,7 +125,7 @@ export const services = [
     ],
     deliverables: ["Complete codebase (front-end + backend) in your Git repository", "Database schema and migration scripts", "API documentation", "Deployed staging and production environments", "Admin access and hand-over video"],
     stack: ["React", "Next.js", "Node.js", "Express", "PostgreSQL", "MongoDB", "Prisma", "Supabase", "Stripe", "Docker"],
-    projects: ["repup", "jarvis", "books-store"],
+    projects: ["repup", "gita-scroll", "jarvis"],
     timeline: "3–8 weeks for a typical MVP",
     faqs: [
       { q: "MongoDB or PostgreSQL?", a: "PostgreSQL for most products because relational data and reporting get easier later. MongoDB when the data is genuinely document-shaped or your team already runs it." },
@@ -207,7 +207,7 @@ export const services = [
     ],
     deliverables: ["Production web app with AI features", "Prompt and evaluation suite", "Cost and usage dashboard", "Security review and guardrails", "Documentation and hand-over"],
     stack: ["Claude API", "Anthropic SDK", "Node.js", "Next.js", "PostgreSQL + pgvector", "LangChain (when useful)", "Vercel AI SDK"],
-    projects: ["jarvis", "repup"],
+    projects: ["jarvis", "gita-scroll", "repup"],
     timeline: "3–8 weeks for a first AI feature or MVP",
     faqs: [
       { q: "Which AI models do you use?", a: "Mostly Claude, because of its long context and reliability with documents. I pick the model per task and keep the code provider-agnostic where it's cheap to do so." },
@@ -330,7 +330,7 @@ export const services = [
     ],
     deliverables: ["Deployed SaaS with auth, billing and admin", "Marketing landing page", "Source code in your repository", "Architecture document", "Launch checklist and hand-over"],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Stripe", "Tailwind CSS", "Resend", "Vercel"],
-    projects: ["repup", "jarvis"],
+    projects: ["gita-scroll", "repup", "jarvis"],
     timeline: "4–8 weeks",
     faqs: [
       { q: "How do you keep the scope small?", a: "We start with the one workflow a customer would pay for, cut everything else to a backlog, and ship that first. Features earn their way in." },
@@ -576,7 +576,7 @@ export const services = [
     ],
     deliverables: ["Written audit with prioritised fixes", "Implementation of the fixes", "Before/after Lighthouse and CrUX report", "Monitoring setup", "Guidelines to keep it fast"],
     stack: ["Next.js", "React", "Vite", "Cloudflare", "Vercel", "WordPress", "Lighthouse", "WebPageTest"],
-    projects: ["repup", "portfolio", "agrogrow"],
+    projects: ["gita-scroll", "repup", "portfolio"],
     timeline: "Audit in 2–3 days, fixes in 1–2 weeks",
     faqs: [
       { q: "How much faster will my site get?", a: "Most sites go from a 30–60 mobile PageSpeed score to 85–95. I give a realistic target after the audit." },
@@ -658,7 +658,7 @@ export const services = [
     ],
     deliverables: ["Installable PWA with offline support", "Push notification setup", "Sync engine and conflict handling", "Lighthouse PWA audit passing", "Deployment and install guides for users"],
     stack: ["Next.js", "React", "Service Workers", "IndexedDB", "Web Push", "Supabase", "Tailwind CSS", "TypeScript"],
-    projects: ["repup", "agrogrow"],
+    projects: ["repup", "gita-scroll"],
     timeline: "3–8 weeks",
     faqs: [
       { q: "Do PWAs work on iPhone?", a: "Yes. Install from Safari's Share menu, offline support works, and push notifications are supported from iOS 16.4 onwards." },
@@ -740,7 +740,7 @@ export const services = [
     ],
     deliverables: ["Supabase project with migrations in Git", "Auth flows and RLS policies with tests", "Realtime or sync implementation", "Edge functions and storage setup", "Security review report"],
     stack: ["Supabase", "PostgreSQL", "Next.js", "React", "TypeScript", "Edge Functions", "pgvector", "Prisma / Drizzle"],
-    projects: ["repup"],
+    projects: ["repup", "gita-scroll"],
     timeline: "1–4 weeks",
     faqs: [
       { q: "Can you audit our existing Supabase project?", a: "Yes. A fixed-price security and schema audit covers RLS gaps, exposed keys, missing indexes and migration hygiene." },

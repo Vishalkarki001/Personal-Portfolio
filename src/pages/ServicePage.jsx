@@ -34,7 +34,7 @@ export default function ServicePage({ slug: slugProp }) {
   const canonical = absoluteUrl(servicePath(s.slug));
 
   return (
-    <div className="min-h-screen bg-white dark:bg-black text-slate-900 dark:text-white selection:bg-orange-500/30">
+    <div className="min-h-screen bg-white dark:bg-transparent text-slate-900 dark:text-white selection:bg-orange-500/30">
       <Seo title={s.metaTitle} description={s.metaDescription} canonical={canonical} />
       <Header />
 
