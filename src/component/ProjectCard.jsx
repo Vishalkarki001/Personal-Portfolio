@@ -59,14 +59,16 @@ export default function ProjectCard({ project, compact = false }) {
         </div>
 
         <div className="mt-5 flex items-center gap-4">
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-slate-800 dark:text-white hover:text-orange-500 transition-colors"
-          >
-            <FiGithub /> Code
-          </a>
+          {project.link && (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-slate-800 dark:text-white hover:text-orange-500 transition-colors"
+            >
+              <FiGithub /> Code
+            </a>
+          )}
           {project.live && (
             <a
               href={project.live}

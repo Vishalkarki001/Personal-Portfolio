@@ -61,14 +61,16 @@ function FeaturedProject({ project, flip = false }) {
               <FiExternalLink /> Open live app <FiArrowRight className="transition-transform group-hover/btn:translate-x-1" />
             </m.a>
           )}
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-slate-800 dark:text-white hover:text-orange-500 transition-colors"
-          >
-            <FiGithub /> Source code
-          </a>
+          {project.link && (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-slate-800 dark:text-white hover:text-orange-500 transition-colors"
+            >
+              <FiGithub /> Source code
+            </a>
+          )}
         </div>
       </div>
     </FadeUp>
