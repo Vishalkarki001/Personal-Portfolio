@@ -45,7 +45,7 @@ export const projects = [
     ],
     technologies: ["React", "TypeScript", "Node.js", "PostgreSQL", "Claude AI"],
     image: jarvis,
-    live: "https://jarvis-rcsa.up.railway.app",
+    live: "https://app.jarvisengine.com",
     featured: true,
   },
   {
